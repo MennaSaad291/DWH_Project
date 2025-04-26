@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="Source Connection"
+  DTS:DTSID="{A670C272-7454-4E11-AC45-6E1FAADE794E}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=DESKTOP-BBK76R8;Initial Catalog=HospitalManagementSystem;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-DWH_Project-{A670C272-7454-4E11-AC45-6E1FAADE794E}DESKTOP-BBK76R8.HospitalManagementSystem;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
